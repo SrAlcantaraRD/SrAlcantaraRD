@@ -1,15 +1,36 @@
-# Hi, I'm SrAlcantaraRD 👋
+<!-- Profile hero -->
+<div align="center">
+ <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=300&color=timeGradient&section=header&reversal=true&text=Gabriel+Alc%C3%A1ntara&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&stroke=c84c14&strokeWidth=0&desc=Solutions+Architect+%C2%B7+Software+Engineer&descSize=20&descAlign=50&descAlignY=65"
+    alt="Gabriel Alcántara — Solutions Architect & Software Engineer"
+    width="100%"
+  />
+  
 
-<img src="https://komarev.com/ghpvc/?username=SrAlcantaraRD&color=blue&style=flat-square" alt="Visitas al perfil" />
 
-Product-minded software builder exploring **AI, mobile, computer vision & sports**.
 
-💻 [Website](https://gabrielalcantara.com)
-⚽️ [Pachanga Community](https://pachangaapp.com)
+<p><strong>Solutions Architect & Software Engineer · Builder @ Pachanga Community · Based in Spain</strong></p>
+  <p>
+    I turn operational and industrial bottlenecks into automated, traceable systems—eliminating<br />
+    repetitive work so people can focus on what requires real <strong>human judgment</strong>.<br />
+    Focused on <strong>software architecture, real-time systems, integrations & end-to-end product delivery</strong>.
+  </p>
+  <p>
+    <a href="https://www.linkedin.com/in/gabrielalcantara/">LinkedIn</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:gabrielalcantara.93@gmail.com">Email</a>
+    &nbsp;·&nbsp;
+    <a href="https://gabrielalcantara.com/">Website</a>
+    &nbsp;·&nbsp;
+    <a href="https://pachangaapp.com">Pachanga Community</a>
+  </p>
+
+  <img src="https://komarev.com/ghpvc/?username=SrAlcantaraRD&color=blue&style=flat-square" alt="Profile views" />
+</div>
 
 ---
 
-### 🧠 Mindset & Philosophy
+## Mindset & Philosophy
 
 Curiosity has always been the driving force behind everything I do.
 
@@ -23,27 +44,20 @@ I also believe software doesn’t exist in isolation. Great products emerge wher
 
 ---
 
-### 🚀 What I'm Up To
+## Selected work
 
-- ⚽ Building **Pachanga Community** (React Native, Expo, TypeScript & computer vision for football analytics).
-- 🤖 **Active & Self-Taught AI Learner**: Deep diving into LLMs, RAG, caching strategies, ML, and computer vision through public documentation, official resources, and hands-on experimentation.
-- 🇬🇧 **Continuous Growth**: Studying and preparing for my **C1 English** certification to level up global collaboration.
+| Project | What it demonstrates |
+| --- | --- |
+| **[Pachanga Community](https://gabrielalcantara.com/en/projects/pachanga-community/)**<br><sub>End-to-end product &amp; mobile</sub> | Amateur football product built with React Native, Expo, and hexagonal architecture. |
+| **[Nakire TPS](https://gabrielalcantara.com/en/projects/nakire-tps/)**<br><sub>Real-time industrial systems</sub> | Coordinating people, software, and industrial devices in real time. |
+| **[Bodega Digital](https://gabrielalcantara.com/en/projects/)**<br><sub>Operational software &amp; systems</sub> | Practical software solutions designed around real operational workflows. |
+| **[LoveISDIN](https://gabrielalcantara.com/en/projects/)**<br><sub>Full-stack &amp; technical leadership</sub> | Brand platform built with Node.js, MySQL, React, and Redis, pairing technical direction with product delivery. |
+| **[MSyupply](https://gabrielalcantara.com/en/projects/)**<br><sub>Integration &amp; full-stack</sub> | Product integration layer and full-stack development with AngularJS, Redux, and Sass. |
 
----
 
-### 🛠️ Featured Projects
+## What I'm Up To
 
-- **Event-Driven Warehouse System**: 
-  - *Description*: Designed and built a scalable, asynchronous event-driven architecture to streamline warehouse operations, decouple microservices, and ensure reliable data flow.
-  - *Core Focus*: Distributed systems, event streaming, scalability, and robust backend patterns.
-- **Pachanga Community**:
-  - *Description*: A product merging mobile tech and computer vision for football analytics.
-  - *Link*: [pachangaapp.com](https://pachangaapp.com)
-
----
-
-### 🛠️ Tech Stack & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,python,ollama,aws,docker,git&theme=dark" />
-</p>
+- **Building Pachanga Community:** Developing an amateur football platform with React Native, Expo, TypeScript, and computer vision for football analytics.
+- **Cybersecurity MSc @ UOC:** Pursuing a Master's degree in Cybersecurity at Universitat Oberta de Catalunya, focusing on secure architectures and system resilience.
+- **Active AI & ML Exploration:** Deep diving into LLMs, RAG, caching strategies, and computer vision through hands-on experimentation.
+- **Continuous Growth:** Preparing for my C1 English certification to strengthen global technical collaboration.
